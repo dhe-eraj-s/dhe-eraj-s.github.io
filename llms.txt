@@ -1,6 +1,6 @@
 # Dheeraj Sivakumar (also "Dheeraj S")
 
-> Founder & CEO of XAGI Labs, a frontier AI and AI safety research lab building the accountability layer for autonomous AI. Creator of MELRA, an open-source execution kernel for governed AI agents. IIT Madras, Class of 2029. Based in Thiruvananthapuram, Kerala, India.
+> Founder & CEO of XAGI Labs, an AI research lab building the control layer for AI agents (what they may do, what they did, and how they recover). Creator of MELRA, an open-source execution layer for AI agents. IIT Madras, Class of 2029. Based in Thiruvananthapuram, Kerala, India.
 
 - [Home](https://dhe-eraj-s.github.io/): bio, current work, earlier ventures
 - [LinkedIn](https://www.linkedin.com/in/dheeraj-s-)
